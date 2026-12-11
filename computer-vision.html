@@ -15,7 +15,7 @@
     <header class="subpage-header">
         <h1>Computer Vision Projects</h1>
         <div class="header-stripe"></div>
-        <p>Object Detection, Pose Estimation, Medical Segmentation & Vision Transformers</p>
+        <p>Object Detection, Pose Estimation, Medical Segmentation & CNN Architectures</p>
     </header>
 
     <!-- Bottom Navigation (Mobile) -->
@@ -55,16 +55,44 @@
 
         <div class="project">
             <h3>
+                Brain Tumor Detection – ResNet18, U-Net & Grad-CAM <span class="badge cv">Medical AI</span>
+            </h3>
+            <p>
+                Developed an end-to-end brain MRI tumor detection and explainability pipeline in PyTorch combining ResNet18 classification with U-Net-inspired segmentation and Grad-CAM visual heatmaps.
+            </p>
+            <ul>
+                <li>Hybrid segmentation and classification workflow for medical MRI analysis</li>
+                <li>Grad-CAM saliency overlays to verify spatial region attribution</li>
+            </ul>
+            <a href="https://www.kaggle.com/code/yashpalthakor/brain-tumor-detection-pytorch-resnet18-grad-cam" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                Solar Magnetic Tornado Detection <span class="badge pytorch">YOLOv8</span>
+            </h3>
+            <p>
+                Built an object detection pipeline in PyTorch using Ultralytics YOLOv8 to detect and localize solar magnetic tornadoes in solar imagery for the Russian Olympiad in AI 2026 (Task C).
+            </p>
+            <ul>
+                <li>Custom bounding-box preprocessing and augmentation for astrophysical imagery</li>
+                <li>Fine-tuned YOLOv8 detection weights with confidence threshold optimization</li>
+            </ul>
+            <a href="https://www.kaggle.com/code/yashpalthakor/yolov8-solar-magnetic-tornado-detection" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
                 CCTV Fall & Lying-Down Detection <span class="badge cv">YOLOv8-Pose</span>
             </h3>
             <p>
-                Built a real-time human pose estimation and safety monitoring pipeline using Ultralytics YOLOv8-Pose to detect falls and lying-down postures in surveillance footage.
+                Built a human pose estimation and safety monitoring pipeline using Ultralytics YOLOv8-Pose to detect falls and lying-down postures in surveillance footage.
             </p>
             <ul>
-                <li>Keypoint skeleton extraction paired with geometric posture-angle heuristics</li>
-                <li>Optimized inference pipeline for low-latency CCTV safety monitoring</li>
+                <li>Keypoint skeleton extraction paired with posture-angle classification</li>
+                <li>Designed for low-latency indoor safety monitoring</li>
             </ul>
-            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+            <a href="https://www.kaggle.com/code/yashpalthakor/cctv-fall-lying-down-detection-using-yolov8-pose" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
@@ -72,55 +100,27 @@
                 AerialThermal-YOLO: 7-Class Aerial Detection <span class="badge pytorch">PyTorch</span>
             </h3>
             <p>
-                Engineered a multi-class object detection pipeline tailored for aerial thermal imagery across 7 distinct target classes, addressing low-contrast infrared signatures and small-object scale variance.
+                Engineered a multi-class object detection pipeline for aerial thermal imagery across 7 target classes, addressing low-contrast infrared signatures and small-object scale variance.
             </p>
             <ul>
-                <li>Custom thermal-spectrum augmentations and anchor/NMS threshold tuning</li>
-                <li>Evaluated precision-recall tradeoffs across rare aerial object classes</li>
+                <li>Custom thermal-spectrum augmentations and NMS threshold tuning</li>
+                <li>Evaluated precision-recall tradeoffs across multi-class aerial targets</li>
             </ul>
-            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+            <a href="https://www.kaggle.com/code/yashpalthakor/aerialthermal-yolo-7-class-aerial" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                Attention U-Net for Pancreatic CT Segmentation <span class="badge cv">Medical AI</span>
+                Attention U-Net for Pancreatic CT Segmentation <span class="badge cv">Segmentation</span>
             </h3>
             <p>
-                Implemented an Attention U-Net architecture in PyTorch for semantic segmentation of pancreatic structures in abdominal CT scans, using attention gates to suppress irrelevant background regions.
+                Implemented an Attention U-Net architecture in PyTorch for semantic segmentation of pancreatic structures in abdominal CT scans, using attention gates to suppress background noise.
             </p>
             <ul>
                 <li>Combined Dice + Binary Cross-Entropy loss for class-imbalanced anatomical masks</li>
-                <li>Slice-wise preprocessing and spatial augmentation for volumetric CT data</li>
+                <li>Slice-wise preprocessing and spatial augmentation for CT scan volumes</li>
             </ul>
-            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
-        </div>
-
-        <div class="project">
-            <h3>
-                Two-Stream Vision Transformer for Traffic Accident Detection <span class="badge pytorch">ViT</span>
-            </h3>
-            <p>
-                Designed a two-stream Vision Transformer (ViT) pipeline capturing both spatial appearance and temporal motion cues to classify and anticipate traffic collisions from dashcam video streams.
-            </p>
-            <ul>
-                <li>Dual-branch spatial and optical-flow/temporal frame representation</li>
-                <li>End-to-end PyTorch training with frame-level risk scoring</li>
-            </ul>
-            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
-        </div>
-
-        <div class="project">
-            <h3>
-                AI vs. Real Image Forensics Detector <span class="badge">Kaggle Bronze</span>
-            </h3>
-            <p>
-                Trained a PyTorch ResNet18 forensics classifier to distinguish synthetic AI-generated imagery from authentic photographs by capturing high-frequency generation artifacts.
-            </p>
-            <ul>
-                <li>Awarded a Kaggle Notebook Bronze Medal with strong community adoption</li>
-                <li>Analyzed failure modes across varied compression levels and generative backbones</li>
-            </ul>
-            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+            <a href="https://www.kaggle.com/code/yashpalthakor/attention-u-net-for-pancreatic-ct-segmentation" target="_blank">View on Kaggle</a>
         </div>
 
         <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
