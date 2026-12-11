@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP Projects - Yashpalsinh Thakor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-nlp">
+
+    <header class="subpage-header">
+        <h1>Natural Language Processing Projects</h1>
+        <div class="header-stripe"></div>
+        <p>Transformers, Text Classification, Evaluation Calibration & Document OCR</p>
+    </header>
+
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="computer-vision.html" class="bottom-nav-link">
+            <i class="fa-solid fa-eye"></i>
+            <span>CV</span>
+        </a>
+        <a href="nlp.html" class="bottom-nav-link active">
+            <i class="fa-solid fa-language"></i>
+            <span>NLP</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Top Navigation (Desktop) -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#projects">Featured</a></li>
+            <li><a href="computer-vision.html">Computer Vision</a></li>
+            <li><a href="nlp.html" class="active">NLP Projects</a></li>
+            <li><a href="other-ai.html">Other AI & ML</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="projects">
+        <h2>Transformers, Text Intelligence & Document AI</h2>
+
+        <div class="project">
+            <h3>
+                EduBERT: Intelligent Question Classification <span class="badge nlp">Kaggle Bronze</span>
+            </h3>
+            <p>
+                Fine-tuned a BERT-based transformer classifier in PyTorch to automatically categorize educational questions by topic and cognitive difficulty level.
+            </p>
+            <ul>
+                <li>Transformer tokenization, attention mask handling, and AdamW linear warmup scheduling</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal for clean architecture and reproducible evaluation</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                EscalGuard: Neural Text-Based Escalation Predictor <span class="badge nlp">Kaggle Bronze</span>
+            </h3>
+            <p>
+                Engineered a neural NLP pipeline to flag high-risk customer support tickets before escalation, helping support teams prioritize urgent issues early.
+            </p>
+            <ul>
+                <li>Handled severe class imbalance using weighted loss functions and threshold tuning</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal with 10+ community upvotes</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                Why Accuracy Fails: AI Text Detection with PyTorch <span class="badge pytorch">PyTorch</span>
+            </h3>
+            <p>
+                Built a deep learning classifier to detect LLM-generated vs. human-written text while demonstrating why raw accuracy misleads on imbalanced text distributions.
+            </p>
+            <ul>
+                <li>Benchmarked Precision-Recall curves, F1-score, ROC-AUC, and probability calibration</li>
+                <li>Highlighted evaluation pitfalls critical for real-world NLP deployment</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                SpanishInvoice OCR Information Extraction <span class="badge nlp">Document AI</span>
+            </h3>
+            <p>
+                Developed an end-to-end PyTorch OCR and structured key-value extraction pipeline for parsing line items, tax fields, and totals from Spanish-language invoices.
+            </p>
+            <ul>
+                <li>Combined optical character recognition preprocessing with neural entity extraction</li>
+                <li>Structured noisy document layouts into clean JSON/tabular records</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Yashpalsinh Thakor. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
