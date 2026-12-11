@@ -4,198 +4,131 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Other AI & ML Projects - Yashpalsinh Thakor</title>
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-    <style>
-        body {
-            font-family: 'IBM Plex Mono', 'Inter', Arial, sans-serif;
-            background-color: #fefefe;
-            color: #0a1e3f;
-            margin: 0;
-            padding: 0;
-            line-height: 1.65;
-        }
-        header {
-            background-color: #0a1e3f;
-            color: #fefefe;
-            padding: 2rem 0 1.4rem 0;
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-        header h1 {
-            font-family: 'Doto', 'Inter', Arial, sans-serif;
-            font-weight: 700;
-            margin: 0;
-            font-size: 2.3rem;
-            letter-spacing: 1px;
-        }
-        section {
-            padding: 2rem 3rem;
-            background: #ffffff;
-            border-radius: 10px;
-            max-width: 950px;
-            margin: 0 auto 2.5rem auto;
-            box-shadow: 0 4px 16px rgba(10, 30, 63, 0.09);
-            display: flex;
-            flex-direction: column;
-            gap: 1.4rem;
-        }
-        section h2 {
-            font-family: 'Doto', 'Inter', sans-serif;
-            font-weight: 600;
-            color: #0353a4;
-            border-bottom: 2px solid #0353a4;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1rem;
-        }
-        .project {
-            background: #f8f9fc;
-            border: 1px solid #d9e2ec;
-            border-radius: 8px;
-            padding: 1rem 1.4rem;
-            box-shadow: 0 1px 4px rgba(10, 30, 63, 0.04);
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 1.1rem;
-        }
-        .project h3 {
-            color: #0a1e3f;
-            margin-bottom: 0.17rem;
-            font-size: 1.08rem;
-            font-weight: 600;
-        }
-        .project .badge {
-            background-color: #ffc107;
-            color: #232323;
-            padding: 2px 13px;
-            border-radius: 11px;
-            font-size: 0.82em;
-            font-weight: 600;
-            margin-left: 8px;
-            vertical-align: middle;
-            display: inline-block;
-        }
-        .project .badge.pytorch { background-color: #ee4c2c; color: #fff; }
-        .project .badge.in-progress { background-color: #ffe066; color: #7d6b00; }
-        .project p {
-            color: #33475b;
-            font-size: 1em;
-            margin: 0.3rem 0 0.8rem 0;
-        }
-        .project a {
-            color: #0353a4;
-            font-weight: 600;
-            text-decoration: none;
-            border: 2px solid transparent;
-            padding: 6px 12px;
-            border-radius: 6px;
-            transition: background-color 0.22s, border-color 0.19s;
-            align-self: flex-start;
-        }
-        .project a:hover {
-            background-color: #0353a4;
-            color: #fff;
-            border-color: #0353a4;
-        }
-        .back-button {
-            background-color: #0a1e3f;
-            border: none;
-            color: white;
-            padding: 10px 22px;
-            text-align: center;
-            text-decoration: none;
-            display: inline-block;
-            font-size: 16px;
-            margin: 14px 2px 0 0;
-            cursor: pointer;
-            border-radius: 6px;
-        }
-        .back-button a {
-            color: #fefefe;
-            text-decoration: none;
-        }
-        footer {
-            background-color: #0a1e3f;
-            color: #fefefe;
-            text-align: center;
-            padding: 1rem 0;
-        }
-        /* Responsive */
-        @media (max-width: 768px) {
-            header h1 { font-size: 1.5rem; }
-            section { padding: 1.2rem 0.5rem; gap: 1.1rem; }
-            .project { padding: 8px 4px; }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="theme-other">
 
-    <header>
+    <header class="subpage-header">
         <h1>Other AI & ML Projects</h1>
+        <div class="header-stripe"></div>
+        <p>Tabular Transformers, Recommender Systems, Financial ML & Quantum Optimization</p>
     </header>
 
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="computer-vision.html" class="bottom-nav-link">
+            <i class="fa-solid fa-eye"></i>
+            <span>CV</span>
+        </a>
+        <a href="nlp.html" class="bottom-nav-link">
+            <i class="fa-solid fa-language"></i>
+            <span>NLP</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Top Navigation (Desktop) -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#projects">Featured</a></li>
+            <li><a href="computer-vision.html">Computer Vision</a></li>
+            <li><a href="nlp.html">NLP Projects</a></li>
+            <li><a href="other-ai.html" class="active">Other AI & ML</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
     <section id="projects">
-        <h2>Projects</h2>
+        <h2>Tabular Deep Learning, Recommenders & Domain AI</h2>
 
         <div class="project">
             <h3>
-                Bike-Sharing Demand Prediction
-                <span class="badge in-progress">Working on it</span>
+                Stress & Productivity Transformer <span class="badge pytorch">Kaggle Bronze</span>
             </h3>
             <p>
-                Regression-based ML project forecasting daily bike rentals using weather, calendar, and temporal features. Implements data cleaning, feature engineering, and model tuning.
+                Built an attention-based PyTorch Transformer model to predict workplace stress and productivity patterns from behavioral and lifestyle indicators.
             </p>
+            <ul>
+                <li>Multi-head self-attention layers over continuous and categorical feature embeddings</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal with 18+ community upvotes</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                Titanic Survival Prediction <span class="badge pytorch">PyTorch</span>
+                Performance Prediction FT-Transformer <span class="badge pytorch">Kaggle Bronze</span>
             </h3>
             <p>
-                Predictive modeling on the classic Titanic dataset, focusing on feature extraction, imputation, and comparative analysis between classic ML algorithms (Logistic Regression, Random Forest).
+                Implemented a Feature Tokenizer Transformer (FT-Transformer) in PyTorch to model non-linear feature interactions in structured tabular datasets.
             </p>
-            <a href="https://github.com/Thakor-Yashpal/Titanic-Survival-Prediction">View Project</a>
+            <ul>
+                <li>Projected numerical and categorical columns into uniform token embeddings for Transformer blocks</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal with 12+ community upvotes</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                TV Script Generation (RNN-based)
-                <span class="badge pytorch">PyTorch,Python</span>
+                TMDB Hybrid Movie Recommender <span class="badge pytorch">Kaggle Bronze</span>
             </h3>
             <p>
-                Utilizes Recurrent Neural Networks (RNNs) to generate creative TV script text based on show transcripts, demonstrating sequence modeling skills.
+                Engineered a hybrid recommendation engine in PyTorch combining collaborative user-item embeddings with content-based metadata representations.
             </p>
-             <a href="https://github.com/Thakor-Yashpal/TV-Script-Generator">View Project</a>
+            <ul>
+                <li>Jointly learned latent user-movie interactions alongside genre, cast, and keyword embeddings</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal with 13+ community upvotes</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                Face Generation (GANs)
-                <span class="badge in-progress">Working on it</span>
+                Financial Sentiment Neural Network <span class="badge pytorch">PyTorch, RoBERTa</span>
             </h3>
             <p>
-                Applies Generative Adversarial Networks to synthesize realistic human faces from noise, showcasing knowledge of adversarial model architectures and training tricks.
+                Developed a financial sentiment analysis pipeline using RoBERTa fine-tuned on 5,800+ labeled financial sentences to classify market news into negative, neutral, or positive sentiment.
             </p>
+            <ul>
+                <li>Domain-adapted transformer fine-tuning for equity research and financial text signals</li>
+                <li>Full training and inference codebase hosted on GitHub</li>
+            </ul>
+            <a href="https://github.com/Thakor-Yashpal/Financial-Sentiment-Neural-Network-" target="_blank">View on GitHub</a>
         </div>
 
         <div class="project">
             <h3>
-                Financial-Sentiment-Neural-Network
-                <span class="badge pytorch">PyTorch,Python,RoBERTa</span>
+                QubitOpt — AI-Guided Quantum Circuit Optimization <span class="badge">Quantum ML</span>
             </h3>
             <p>
-                Developed a financial sentiment analysis system using RoBERTa, fine-tuned on 5,800+ labeled financial sentences. The model classifies communications into negative, neutral, or positive to support equity research and investment decisions.
+                Explored machine learning-guided optimization of parameterized quantum circuits to reduce gate depth and improve variational state preparation fidelity.
             </p>
-             <a href="https://github.com/Thakor-Yashpal/Financial-Sentiment-Neural-Network-">View Project</a>
+            <ul>
+                <li>Evaluated heuristic and neural parameter initialization strategies for noisy quantum simulation</li>
+                <li>Reproducible benchmark notebook on Kaggle</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
-        <div class="back-button"><a href="index.html">Back to Portfolio</a></div>
+        <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
     </section>
 
     <footer>
-        <p>© 2025 Yashpalsinh Thakor. All rights reserved.</p>
+        <p>© 2026 Yashpalsinh Thakor. All rights reserved.</p>
     </footer>
+
 </body>
 </html>

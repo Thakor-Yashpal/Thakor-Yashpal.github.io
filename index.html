@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -5,377 +6,231 @@
     <title>Yashpalsinh Thakor - Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="styles.css">
-    <body>
+</head>
+<body>
 
-        <header>
-            <h1>Yashpalsinh Thakor</h1>
-            <div class="header-stripe"></div>
-            <p>PyTorch & Deep Learning | Python Developer</p>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/yashpalsinh-thakor-279129215/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/Thakor-Yashpal" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.kaggle.com/yashpalthakor" target="_blank" aria-label="Kaggle"><i class="fa-brands fa-kaggle"></i></a>
-                <a href="https://x.com/Yashpalsinh_0" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-            </div>
+    <header id="home">
+        <h1>Yashpalsinh Thakor</h1>
+        <div class="header-stripe"></div>
+        <p>AI/ML & Computer Vision Engineer | PyTorch & Python Developer</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/yashpalsinh-thakor-279129215/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.kaggle.com/yashpalthakor" target="_blank" aria-label="Kaggle"><i class="fa-brands fa-kaggle"></i></a>
+            <a href="https://x.com/Yashpalsinh_0" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+    </header>
 
-<style>
-/* ============================================================
-   MOBILE NAVIGATION FIX
-   ============================================================ */
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="#home" class="bottom-nav-link active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#projects" class="bottom-nav-link">
+            <i class="fa-solid fa-code"></i>
+            <span>Projects</span>
+        </a>
+        <a href="#skills" class="bottom-nav-link">
+            <i class="fa-solid fa-brain"></i>
+            <span>Skills</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
 
-/* Hide top-nav and use bottom-nav on small screens */
-@media (max-width: 767px) {
-  .top-nav {
-    display: none !important;
-  }
-
-  .bottom-nav {
-    display: flex;
-    position: fixed;
-    left: 0;
-    bottom: 0;
-    width: 100vw;
-    height: 54px;
-    background: #0a1e3f;
-    justify-content: space-around;
-    align-items: center;
-    box-shadow: 0 -2px 12px rgba(10, 30, 63, 0.12);
-    z-index: 9999;
-  }
-
-  .bottom-nav-link {
-    color: #fff;
-    text-decoration: none;
-    font-size: 0.95em;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex: 1 1 0;
-    height: 100%;
-    transition: background 0.16s;
-    padding: 0;
-    margin: 0;
-  }
-
-  .bottom-nav-link i {
-    font-size: 1.15rem;
-    line-height: 1;
-  }
-
-  .bottom-nav-link span {
-    font-size: 0.8em;
-    margin-top: 1px;
-    line-height: 1.1;
-    letter-spacing: 0.01em;
-  }
-
-  .bottom-nav-link.active,
-  .bottom-nav-link:hover,
-  .bottom-nav-link:focus {
-    background: #0353a4;
-    border-radius: 8px 8px 0 0;
-  }
-
-  /* Prevent content from being hidden behind bottom nav */
-  body {
-    margin-bottom: 54px;
-  }
-}
-
-/* Keep top-nav visible on larger screens */
-@media (min-width: 768px) {
-  .bottom-nav {
-    display: none !important;
-  }
-}
-
-</style>
-</header>
-
-<!-- Bottom Navigation (for mobile) -->
-<nav class="bottom-nav">
-  <a href="#home" class="bottom-nav-link active">
-    <i class="fa-solid fa-house"></i>
-    <span>Home</span>
-  </a>
-  <a href="#projects" class="bottom-nav-link">
-    <i class="fa-solid fa-code"></i>
-    <span>Projects</span>
-  </a>
-  <a href="#skills" class="bottom-nav-link">
-    <i class="fa-solid fa-brain"></i>
-    <span>Skills</span>
-  </a>
-  <a href="contact.html" class="bottom-nav-link">
-    <i class="fa-solid fa-envelope"></i>
-    <span>Contact</span>
-  </a>
-</nav>
-
-
-        <!-- Top (desktop/mobile) responsive navbar -->
-        <nav class="top-nav" id="top-nav">
+    <!-- Top Navigation (Desktop) -->
+    <nav class="top-nav" id="top-nav">
         <ul>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#coming-soon">Coming Soon</a></li>
             <li><a href="#computer-vision">Computer Vision</a></li>
             <li><a href="#nlp-projects">NLP Projects</a></li>
             <li><a href="#other-ai">Other AI & ML</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
-        </nav>
+    </nav>
 
+    <section id="projects">
+        <h2>Featured Projects</h2>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="project">
-            <h3>Rice Type Classification – PyTorch, Custom CNN</h3>
+        <div class="project">
+            <h3>Attention Is All Your Heart Needs – PyTorch Tabular Transformer</h3>
             <p>
-                Engineered a custom convolutional neural network with PyTorch to accurately classify rice varieties. Designed efficient data preprocessing and augmentation pipelines, and implemented GPU-accelerated training for rapid experimentation and model optimization.
+                Designed and trained a custom self-attention Transformer architecture in PyTorch for clinical heart disease prediction (Kaggle Playground S6E2), achieving a validation ROC-AUC of 0.9532.
             </p>
             <ul>
-                <li>Robust image preprocessing and dataset balancing</li>
-                <li>End-to-end pipeline: data loading, model design, and evaluation metrics</li>
-                <li>Leveraged CUDA for significant speedup in model convergence</li>
-                <li>Open-source code: <a href="https://github.com/Thakor-Yashpal/Small-projrcts-for-DL/tree/main/Type%20Classification" target="_blank">GitHub Project</a></li>
+                <li>Feature tokenization and multi-head self-attention for structured clinical data</li>
+                <li>Stratified K-Fold cross-validation with learning rate scheduling and regularization</li>
+                <li>Kaggle notebook: <a href="https://www.kaggle.com/yashpalthakor" target="_blank">Kaggle Profile</a></li>
             </ul>
-            </div>
+        </div>
 
-            <div class="project">
-            <h3>Gemini Chat – Google Gemini API Integration, Python UI</h3>
-            <p>
-                Designed and developed a smart chatbot in Python by integrating Google's Gemini AI model through API calls. Focused on user experience with a clean interface and demonstrated mastery of external API integration and custom chatbot logic.
-            </p>
-            <ul>
-                <li>Google Gemini API integration for advanced language understanding</li>
-                <li>Customizable UI for seamless and intuitive interaction</li>
-                <li>Demonstrated robust error handling and conversational flow</li>
-                <li>Source code: <a href="https://github.com/Thakor-Yashpal/Gemini-chat-Google-" target="_blank">GitHub</a></li>
-            </ul>
-            </div>
-
-            <div class="project">
-            <h3>Car Object Detection – Deep Learning Pipeline</h3>
-            <p>
-                Built an end-to-end object detection pipeline to locate vehicles in images. Performed dataset annotation, model selection, and training, with a strong focus on accurate localization through bounding box visualization and post-processing.
-            </p>
-            <ul>
-                <li>Labeled and prepared custom car datasets for supervised learning</li>
-                <li>Implemented and fine-tuned detection models (YOLO/Faster RCNN)</li>
-                <li>Visualized model predictions with real-time bounding boxes</li>
-                <li>Repo: <a href="https://github.com/Thakor-Yashpal/Car-Object-Dection" target="_blank">GitHub</a></li>
-            </ul>
-            </div>
-
-            <div class="project">
-            <h3>Titanic Survival Prediction – Classic ML, Feature Engineering</h3>
-            <p>
-                Developed a predictive model to estimate Titanic passenger survival probabilities using feature engineering and statistical modeling. Applied domain expertise to preprocess data and selected optimal classifiers for robust performance.
-            </p>
-            <ul>
-                <li>Feature engineering: missing values, categorical encoding, scaling</li>
-                <li>Evaluated multiple algorithms (Logistic Regression, Random Forest)</li>
-                <li>Performance tuning with cross-validation techniques</li>
-                <li>Project notebook: <a href="https://github.com/Thakor-Yashpal/Titanic-Survival-Prediction" target="_blank">GitHub</a></li>
-            </ul>
-            </div>
-
-            <div class="project">
-            <h3>Animal Faces Image Classifier – PyTorch, AFHQ Dataset</h3>
-            <p>
-                Built a deep CNN in PyTorch for multi-class animal face classification using the AFHQ dataset. Leveraged data augmentation, advanced preprocessing, and model regularization to achieve high accuracy and strong generalization.
-            </p>
-            <ul>
-                <li>Augmented images to improve model robustness</li>
-                <li>Custom architecture optimized for multi-class classification</li>
-                <li>Validated on challenging real-world images</li>
-                <li>Source code: <a href="https://github.com/Thakor-Yashpal/Animal-Face-Image-Classifier" target="_blank">GitHub</a></li>
-            </ul>
-            </div>
-
-            <div class="project">
-            <h3>Personality Pulse – PyTorch NLP + Streamlit Dashboard</h3>
-            <p>
-                Created PersonalityPulse, a personality prediction web app backed by a PyTorch classification model. Achieved ~99% accuracy on Kaggle data, and enabled live predictions using a fast, user-friendly Streamlit interface.
-            </p>
-            <ul>
-                <li>Deep learning classification of personality types (introvert/extrovert)</li>
-                <li>Permutation feature importance for model interpretability</li>
-                <li>Interactive predictions and insights via Streamlit dashboard</li>
-                <li>Open code: <a href="https://github.com/Thakor-Yashpal/PersonalityPulse" target="_blank">GitHub</a></li>
-            </ul>
-            </div>
-
-            <div class="project">
+        <div class="project">
             <h3>🧠 Brain Tumor Detection – PyTorch, ResNet18, U-Net, Grad-CAM</h3>
             <p>
-                Developed an end-to-end brain tumor detection pipeline using PyTorch, leveraging <strong>ResNet18</strong> with <strong>U-Net-inspired segmentation</strong> and <strong>Grad-CAM visualizations</strong> for model explainability. Achieved strong accuracy on public MRI datasets, focusing on practical medical AI applications.
+                Developed an end-to-end brain tumor detection pipeline using PyTorch, leveraging <strong>ResNet18</strong> with <strong>U-Net-inspired segmentation</strong> and <strong>Grad-CAM visualizations</strong> for model explainability on public MRI datasets.
             </p>
             <ul>
-                <li>Hybrid architecture: U-Net segmentation & ResNet18 classification</li>
-                <li>Grad-CAM for interpretable deep learning results</li>
+                <li>Hybrid architecture combining U-Net segmentation and ResNet18 classification</li>
+                <li>Grad-CAM heatmaps for interpretable medical imaging predictions</li>
                 <li>Open-source code: <a href="https://www.kaggle.com/code/yashpalthakor/brain-tumor-detection-pytorch-resnet18-grad-cam/input" target="_blank">Kaggle Project</a></li>
             </ul>
-            </div>
+        </div>
 
-            <div class="project">
-            <h3>NLP ChatBot – TextBlob, Sentiment Analysis, Python</h3>
+        <div class="project">
+            <h3>Solar Magnetic Tornado Detection – PyTorch, Ultralytics YOLOv8</h3>
             <p>
-                Developed a rule-based NLP chatbot in Python, using TextBlob for sentiment analysis and dynamic response tailoring. Demonstrated understanding of conversational AI and natural language processing workflows.
+                Built an object detection pipeline in PyTorch using YOLOv8 to detect and localize solar magnetic tornadoes in solar imagery for the Russian Olympiad in AI 2026 (Task C).
             </p>
             <ul>
-                <li>TextBlob sentiment analysis for adaptive responses</li>
-                <li>Custom response logic for user engagement</li>
-                <li>Focus on simplicity and ease-of-use</li>
-                <li>GitHub code: <a href="https://github.com/Thakor-Yashpal/NLP_ChatBot.py" target="_blank">GitHub</a></li>
+                <li>Custom data preprocessing and bounding-box augmentation for astrophysical imagery</li>
+                <li>Fine-tuned YOLOv8 weights with confidence threshold optimization</li>
+                <li>GitHub profile: <a href="https://github.com/Thakor-Yashpal" target="_blank">GitHub</a></li>
             </ul>
-            </div>
+        </div>
 
-        </section>
-    
-
-        <section id="skills">
-            <h2>Skills</h2>
-                <ul>
-                <li><strong>Languages:</strong> Python, C++, HTML, CSS, JavaScript</li>
-                <li><strong>Deep Learning:</strong> PyTorch, TensorFlow, U-Net, ResNet</li>
-                <li><strong>Data & ML:</strong> NumPy, Pandas, Scikit-Learn, OpenCV</li>
-                <li><strong>NLP:</strong> HuggingFace, LangChain, TextBlob</li>
-                <li><strong>Concepts:</strong> Model Explainability, Image Segmentation, Object Detection, CNNs</li>
-                </ul>
-
-        </section>
-    
-        <section id="experience">
-            <h2>Experience</h2>
-            <div class="experience">
-                <h3>Microsoft (MLSA), Remote Student Ambassador</h3>
-                <p>Sep 2023 - Present</p>
-                <ul>
-                    <li>Organized a large online coding workshop.</li>
-                    <li>Helped fellow students, create robust tech communities, and develop technical and career skills.</li>
-                </ul>
-            </div>
-            <div class="experience">
-                <h3>Nike, Remote - Frontend Developer Intern</h3>
-                <p>May 2023 - Sep 2023</p>
-                <ul>
-                    <li>Developed a project to track daily activities.</li>
-                    <li>Developed foundational UI/UX design skills and gained experience collaborating on large-scale codebases.</li>
-                </ul>
-            </div>
-        </section>
-        
-            <section id="coming-soon">
-            <h2>Projects I’m Currently Working On!</h2>
+        <div class="project">
+            <h3>Personality Pulse – PyTorch + Streamlit Dashboard</h3>
+            <p>
+                Created PersonalityPulse, a personality prediction web app backed by a PyTorch classification model achieving ~99% validation accuracy, deployed with an interactive Streamlit interface.
+            </p>
             <ul>
-                <li>
-                <span class="coming-soon">🚀 Computer Vision App (Serverless)</span>
-                <p class="coming-desc">
-                    Scalable image detection in the cloud—PyTorch + AWS Lambda.
-                    <span class="badge-inprogress">In Progress</span>
-                </p>
-                </li>
-                <li>
-                <span class="coming-soon">🌱 AI for Plant Disease Detection</span>
-                <p class="coming-desc">
-                    CNN-based disease diagnosis and severity scoring for agriculture efficiency.
-                </p>
-                </li>
-                <li>
-                <span class="coming-soon">📝 LSTM Text Classification</span>
-                <p class="coming-desc">
-                    Developing an LSTM-based model for real-world sentiment classification tasks.
-                </p>
-                </li>
-                <li>
-                <span class="coming-soon">🚲 Bike-Sharing Demand Prediction</span>
-                <p class="coming-desc">
-                    Using regression models to forecast bike rentals based on temporal and weather data.
-                </p>
-                </li>
-                <li>
-                <span class="coming-soon">📺 TV Script Generator</span>
-                <p class="coming-desc">
-                    Harnessing RNNs to generate creative television scripts from sample dialog data.
-                </p>
-                </li>
-                <li>
-                <span class="coming-soon">🧑‍🎨 Face Generation</span>
-                <p class="coming-desc">
-                    Training GANs (Generative Adversarial Networks) to synthesize realistic human faces.
-                </p>
-                </li>
-                <li>
-                <span class="coming-soon">💬 Sentiment Analysis Deployment</span>
-                <p class="coming-desc">
-                    End-to-end deployment of a sentiment analysis model as a web API with live demo.
-                </p>
-                </li>
+                <li>Deep learning classification with permutation feature importance</li>
+                <li>Real-time interactive predictions via Streamlit dashboard</li>
+                <li>Open code: <a href="https://github.com/Thakor-Yashpal/PersonalityPulse" target="_blank">GitHub</a></li>
             </ul>
-            </section>
-
-    
-        <section id="computer-vision" style="margin-bottom: 2rem;">
-        <div style="background: #f8f9fc; border-radius: 9px; box-shadow: 0 2px 6px rgba(10,30,63,0.07); padding: 1.2rem 1.5rem; display: flex; align-items: center; gap: 1.1rem;">
-            <span style="font-size: 1.7em; background:#3EC6E0; color:#fff; border-radius:50%; width:2.1em; height:2.1em; text-align:center; display:flex; justify-content:center; align-items:center;">🖼️</span>
-            <div style="flex:1;">
-            <h2 style="color: #0353a4; font-family: 'Doto', 'Inter', Arial, sans-serif; font-size: 1.35rem; margin:0 0 0.25em 0;">Computer Vision Projects with PyTorch</h2>
-            <a href="computer-vision.html" style="color:#0353a4; background:#e3f2fd; border:1.5px solid #0353a4; padding:6px 16px; border-radius:5px;font-size:0.97em;text-decoration:none; font-weight:600; display:inline-block; margin-top:0.2rem;">View More</a>
-            </div>
         </div>
-        </section>
 
-        <section id="nlp-projects" style="margin-bottom: 2rem;">
-        <div style="background: #f8f9fc; border-radius: 9px; box-shadow: 0 2px 6px rgba(10,30,63,0.07); padding: 1.2rem 1.5rem; display: flex; align-items: center; gap: 1.1rem;">
-            <span style="font-size: 1.7em; background:#854cc7; color:#fff; border-radius:50%; width:2.1em; height:2.1em; text-align:center; display:flex; justify-content:center; align-items:center;">🗣️</span>
-            <div style="flex:1;">
-            <h2 style="color: #854cc7; font-family: 'Doto', 'Inter', Arial, sans-serif; font-size: 1.35rem; margin:0 0 0.25em 0;">Natural Language Processing Projects</h2>
-            <a href="nlp.html" style="color:#854cc7; background:#ede7f6; border:1.5px solid #854cc7; padding:6px 16px; border-radius:5px;font-size:0.97em;text-decoration:none; font-weight:600; display:inline-block; margin-top:0.2rem;">View More</a>
-            </div>
-        </div>
-        </section>
-
-        <section id="other-ai">
-        <div style="background: #f8f9fc; border-radius: 9px; box-shadow: 0 2px 6px rgba(10,30,63,0.07); padding: 1.2rem 1.5rem; display: flex; align-items: center; gap: 1.1rem;">
-            <span style="font-size: 1.7em; background:#ee4c2c; color:#fff; border-radius:50%; width:2.1em; height:2.1em; text-align:center; display:flex; justify-content:center; align-items:center;">💡</span>
-            <div style="flex:1;">
-            <h2 style="color: #ee4c2c; font-family: 'Doto', 'Inter', Arial, sans-serif; font-size: 1.35rem; margin:0 0 0.25em 0;">Other AI & ML Projects</h2>
-            <a href="other-ai.html" style="color:#ee4c2c; background:#fff3e3; border:1.5px solid #ee4c2c; padding:6px 16px; border-radius:5px;font-size:0.97em;text-decoration:none; font-weight:600; display:inline-block; margin-top:0.2rem;">View More</a>
-            </div>
-        </div>
-        </section>
-
-
-        <section id="languages">
-            <h2>Languages</h2>
+        <div class="project">
+            <h3>Rice Type Classification – PyTorch, Custom CNN</h3>
+            <p>
+                Engineered a custom convolutional neural network in PyTorch to classify rice varieties with GPU-accelerated training and automated evaluation pipelines.
+            </p>
             <ul>
-                <li>English, Hindi Gujarati, Spanish</li>
+                <li>Robust image preprocessing, augmentation, and dataset balancing</li>
+                <li>End-to-end PyTorch pipeline with CUDA acceleration</li>
+                <li>Open-source code: <a href="https://github.com/Thakor-Yashpal/Small-projrcts-for-DL/tree/main/Type%20Classification" target="_blank">GitHub Project</a></li>
             </ul>
-        </section>    
-        <footer>
-            <p>© 2025 Yashpalsinh Thakor. All rights reserved.</p>
-        </footer>
-    
-        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-        <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
-        <script src="script.js"></script>
-        <script>
-            document.getElementById('hamburger-menu').onclick = function() {
-            document.getElementById('top-nav').classList.toggle('open');
-            this.classList.toggle('open');
-            };
-            </script>
+        </div>
 
-    
-    </body>
-    </html>
+        <div class="project">
+            <h3>Gemini Chat – Google Gemini API Integration, Python UI</h3>
+            <p>
+                Built a conversational AI assistant in Python powered by Google's Gemini API, featuring multi-turn context handling and clean error recovery.
+            </p>
+            <ul>
+                <li>Google Gemini API integration with structured prompt handling</li>
+                <li>Clean, customizable Python interface for responsive interaction</li>
+                <li>Source code: <a href="https://github.com/Thakor-Yashpal/Gemini-chat-Google-" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="clean-list">
+            <li><strong>Languages:</strong> Python, C++, Kotlin, SQL, HTML, CSS, JavaScript</li>
+            <li><strong>Deep Learning & CV:</strong> PyTorch, TensorFlow, JAX, Ultralytics YOLOv8, OpenCV, U-Net, ResNet, Transformers</li>
+            <li><strong>Tabular ML & Data:</strong> Scikit-Learn, LightGBM, XGBoost, CatBoost, NumPy, Pandas, Stratified K-Fold CV</li>
+            <li><strong>NLP & GenAI:</strong> Hugging Face Transformers, LangChain, Gemini API, RoBERTa, TextBlob</li>
+            <li><strong>Deployment & Tools:</strong> FastAPI, ONNX Runtime, Streamlit, Git, GitHub, Linux, Kaggle, Grad-CAM Explainability</li>
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+
+        <div class="experience">
+            <h3>ML/DL Developer — Quantumvest</h3>
+            <p class="date">Oct 2025 – May 2026 | India (Remote)</p>
+            <ul class="clean-list">
+                <li>Built and fine-tuned scalable PyTorch models (with TensorFlow and JAX experimentation) using custom loss functions and training loops to improve classification F1-score and generalization.</li>
+                <li>Engineered reproducible cross-validation and feature workflows, accelerating experiment iteration and optimizing inference latency via ONNX runtime export.</li>
+                <li>Packaged trained models into modular Python inference scripts and FastAPI REST endpoints in collaboration with teammates through Git and GitHub.</li>
+            </ul>
+        </div>
+
+        <div class="experience">
+            <h3>Open Source ML/DL Developer — OSCG VIT</h3>
+            <p class="date">Feb 2025 – Oct 2025</p>
+            <ul class="clean-list">
+                <li>Contributed code improvements, bug fixes, and pull requests across PyTorch-based open-source repositories while incorporating maintainer code-review feedback.</li>
+                <li>Improved model generalization and training throughput through hyperparameter tuning, data augmentation pipelines, and GPU data-loading profiling.</li>
+            </ul>
+        </div>
+
+        <div class="experience">
+            <h3>Python Developer Intern (AI/ML) — lablab.ai</h3>
+            <p class="date">Feb 2024 – May 2024 | Remote</p>
+            <ul class="clean-list">
+                <li>Automated data preprocessing workflows using Python, Pandas, and NumPy, accelerating dataset preparation and delivering working AI/ML prototypes.</li>
+            </ul>
+        </div>
+
+        <div class="experience">
+            <h3>Microsoft Learn Student Ambassador (Alpha & Beta)</h3>
+            <p class="date">Sep 2023 – Oct 2025 | Vadodara, India</p>
+            <ul class="clean-list">
+                <li>Organized and led hands-on coding and AI/ML workshops for 230+ participants, mentoring peers on Python programming, Git workflows, and practical machine learning evaluation.</li>
+            </ul>
+        </div>
+
+        <div class="experience">
+            <h3>Frontend Developer (Virtual Program) — Nike</h3>
+            <p class="date">May 2023 – Oct 2023 | Remote</p>
+            <ul class="clean-list">
+                <li>Developed a responsive daily activity tracker web application using HTML, CSS, and JavaScript while collaborating on structured front-end codebases.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="computer-vision">
+        <div class="hub-card">
+            <span class="hub-icon cv">🖼️</span>
+            <div class="hub-content">
+                <h2>Computer Vision Projects with PyTorch</h2>
+                <a href="computer-vision.html" class="hub-btn cv">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="nlp-projects">
+        <div class="hub-card">
+            <span class="hub-icon nlp">🗣️</span>
+            <div class="hub-content">
+                <h2 class="nlp-title">Natural Language Processing Projects</h2>
+                <a href="nlp.html" class="hub-btn nlp">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="other-ai">
+        <div class="hub-card">
+            <span class="hub-icon other">💡</span>
+            <div class="hub-content">
+                <h2 class="other-title">Other AI & ML Projects</h2>
+                <a href="other-ai.html" class="hub-btn other">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="languages">
+        <h2>Languages</h2>
+        <ul class="clean-list">
+            <li>English, Hindi, Gujarati, Spanish (Beginner)</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2026 Yashpalsinh Thakor. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

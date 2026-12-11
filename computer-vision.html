@@ -4,183 +4,131 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Computer Vision Projects - Yashpalsinh Thakor</title>
-    <!-- Google Fonts for modern look -->
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for potential icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-    <style>
-        body {
-            font-family: 'IBM Plex Mono', 'Inter', Arial, sans-serif;
-            background-color: #fefefe;
-            color: #0a1e3f;
-            margin: 0;
-            padding: 0;
-            line-height: 1.65;
-        }
-        header {
-            background-color: #0a1e3f;
-            color: #fefefe;
-            padding: 2rem 0 1.4rem 0;
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-        header h1 {
-            font-family: 'Doto', 'Inter', Arial, sans-serif;
-            font-weight: 700;
-            margin: 0;
-            font-size: 2.3rem;
-            letter-spacing: 1px;
-        }
-        section {
-            padding: 2rem 3rem;
-            background: #ffffff;
-            border-radius: 10px;
-            max-width: 950px;
-            margin: 0 auto 2.5rem auto;
-            box-shadow: 0 4px 16px rgba(10, 30, 63, 0.09);
-            display: flex;
-            flex-direction: column;
-            gap: 1.4rem;
-        }
-        section h2 {
-            font-family: 'Doto', 'Inter', sans-serif;
-            font-weight: 600;
-            color: #0353a4;
-            border-bottom: 2px solid #0353a4;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1rem;
-        }
-        .project {
-            background: #f8f9fc;
-            border: 1px solid #d9e2ec;
-            border-radius: 8px;
-            padding: 1rem 1.4rem;
-            box-shadow: 0 1px 4px rgba(10, 30, 63, 0.04);
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 1.1rem;
-        }
-        .project h3 {
-            color: #0a1e3f;
-            margin-bottom: 0.17rem;
-            font-size: 1.08rem;
-            font-weight: 600;
-        }
-        .project .badge {
-            background-color: #ffc107;
-            color: #232323;
-            padding: 2px 13px;
-            border-radius: 11px;
-            font-size: 0.82em;
-            font-weight: 600;
-            margin-left: 8px;
-            vertical-align: middle;
-            display: inline-block;
-        }
-        .project .badge.pytorch { background-color: #ee4c2c; color: #fff; }
-        .project .badge.in-progress { background-color: #ffe066; color: #7d6b00; }
-        .project p {
-            color: #33475b;
-            font-size: 1em;
-            margin: 0.3rem 0 0.8rem 0;
-        }
-        .project a {
-            color: #0353a4;
-            font-weight: 600;
-            text-decoration: none;
-            border: 2px solid transparent;
-            padding: 6px 12px;
-            border-radius: 6px;
-            transition: background-color 0.22s, border-color 0.19s;
-            align-self: flex-start;
-        }
-        .project a:hover {
-            background-color: #0353a4;
-            color: #fff;
-            border-color: #0353a4;
-        }
-        .back-button {
-            background-color: #0a1e3f;
-            border: none;
-            color: white;
-            padding: 10px 22px;
-            text-align: center;
-            text-decoration: none;
-            display: inline-block;
-            font-size: 16px;
-            margin: 14px 2px 0 0;
-            cursor: pointer;
-            border-radius: 6px;
-        }
-        .back-button a {
-            color: #fefefe;
-            text-decoration: none;
-        }
-        footer {
-            background-color: #0a1e3f;
-            color: #fefefe;
-            text-align: center;
-            padding: 1rem 0;
-        }
-        /* Responsive */
-        @media (max-width: 768px) {
-            header h1 { font-size: 1.5rem; }
-            section { padding: 1.2rem 0.5rem; gap: 1.1rem; }
-            .project { padding: 8px 4px; }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <header>
+    <header class="subpage-header">
         <h1>Computer Vision Projects</h1>
+        <div class="header-stripe"></div>
+        <p>Object Detection, Pose Estimation, Medical Segmentation & Vision Transformers</p>
     </header>
 
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="computer-vision.html" class="bottom-nav-link active">
+            <i class="fa-solid fa-eye"></i>
+            <span>CV</span>
+        </a>
+        <a href="nlp.html" class="bottom-nav-link">
+            <i class="fa-solid fa-language"></i>
+            <span>NLP</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Top Navigation (Desktop) -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#projects">Featured</a></li>
+            <li><a href="computer-vision.html" class="active">Computer Vision</a></li>
+            <li><a href="nlp.html">NLP Projects</a></li>
+            <li><a href="other-ai.html">Other AI & ML</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
     <section id="projects">
-        <h2>Projects</h2>
+        <h2>PyTorch & Spatial AI Pipelines</h2>
 
         <div class="project">
             <h3>
-                CIFAR-10 Image Classification <span class="badge pytorch">PyTorch</span>
+                CCTV Fall & Lying-Down Detection <span class="badge cv">YOLOv8-Pose</span>
             </h3>
             <p>
-                Developed a convolutional neural network in PyTorch to classify images from the CIFAR-10 dataset. Implemented data augmentation, robust training pipelines, and visualized accuracy and loss performance.
+                Built a real-time human pose estimation and safety monitoring pipeline using Ultralytics YOLOv8-Pose to detect falls and lying-down postures in surveillance footage.
             </p>
-            <a href="https://github.com/Thakor-Yashpal/CIFAR-10-Image-Classification-PyTorch">View Project</a>
-        </div>
-        <div class="project">
-            <h3>
-                coming-soon-02 <span class="badge in-progress">Working on it</span>
-            </h3>
-            <p>
-                New deep learning project is under development! Details and code will be released soon.
-            </p>
-            <a href="#">View Project</a>
-        </div>
-        <div class="project">
-            <h3>
-                coming-soon-03 <span class="badge in-progress">Working on it</span>
-            </h3>
-            <p>
-                Stay tuned for upcoming updates on another state-of-the-art computer vision project.
-            </p>
-            <a href="#">View Project</a>
-        </div>
-        <div class="project">
-            <h3>
-                coming-soon-04 <span class="badge in-progress">Working on it</span>
-            </h3>
-            <p>
-                Exciting computer vision tools and notebooks are in the pipeline and will be added soon.
-            </p>
-            <a href="#">View Project</a>
+            <ul>
+                <li>Keypoint skeleton extraction paired with geometric posture-angle heuristics</li>
+                <li>Optimized inference pipeline for low-latency CCTV safety monitoring</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
-        <div class="back-button"><a href="index.html">Back to Portfolio</a></div>
+        <div class="project">
+            <h3>
+                AerialThermal-YOLO: 7-Class Aerial Detection <span class="badge pytorch">PyTorch</span>
+            </h3>
+            <p>
+                Engineered a multi-class object detection pipeline tailored for aerial thermal imagery across 7 distinct target classes, addressing low-contrast infrared signatures and small-object scale variance.
+            </p>
+            <ul>
+                <li>Custom thermal-spectrum augmentations and anchor/NMS threshold tuning</li>
+                <li>Evaluated precision-recall tradeoffs across rare aerial object classes</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                Attention U-Net for Pancreatic CT Segmentation <span class="badge cv">Medical AI</span>
+            </h3>
+            <p>
+                Implemented an Attention U-Net architecture in PyTorch for semantic segmentation of pancreatic structures in abdominal CT scans, using attention gates to suppress irrelevant background regions.
+            </p>
+            <ul>
+                <li>Combined Dice + Binary Cross-Entropy loss for class-imbalanced anatomical masks</li>
+                <li>Slice-wise preprocessing and spatial augmentation for volumetric CT data</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                Two-Stream Vision Transformer for Traffic Accident Detection <span class="badge pytorch">ViT</span>
+            </h3>
+            <p>
+                Designed a two-stream Vision Transformer (ViT) pipeline capturing both spatial appearance and temporal motion cues to classify and anticipate traffic collisions from dashcam video streams.
+            </p>
+            <ul>
+                <li>Dual-branch spatial and optical-flow/temporal frame representation</li>
+                <li>End-to-end PyTorch training with frame-level risk scoring</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <h3>
+                AI vs. Real Image Forensics Detector <span class="badge">Kaggle Bronze</span>
+            </h3>
+            <p>
+                Trained a PyTorch ResNet18 forensics classifier to distinguish synthetic AI-generated imagery from authentic photographs by capturing high-frequency generation artifacts.
+            </p>
+            <ul>
+                <li>Awarded a Kaggle Notebook Bronze Medal with strong community adoption</li>
+                <li>Analyzed failure modes across varied compression levels and generative backbones</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
+        </div>
+
+        <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
     </section>
 
     <footer>
-        <p>© 2025 Yashpalsinh Thakor. All rights reserved.</p>
+        <p>© 2026 Yashpalsinh Thakor. All rights reserved.</p>
     </footer>
+
 </body>
 </html>

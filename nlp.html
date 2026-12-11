@@ -4,187 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NLP Projects - Yashpalsinh Thakor</title>
-    <!-- Google Fonts for modern look -->
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome (optionally for icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-    <style>
-        body {
-            font-family: 'IBM Plex Mono', 'Inter', Arial, sans-serif;
-            background-color: #fefefe;
-            color: #0a1e3f;
-            margin: 0;
-            padding: 0;
-            line-height: 1.65;
-        }
-        header {
-            background-color: #0a1e3f;
-            color: #fefefe;
-            padding: 2rem 0 1.4rem 0;
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-        header h1 {
-            font-family: 'Doto', 'Inter', Arial, sans-serif;
-            font-weight: 700;
-            margin: 0;
-            font-size: 2.3rem;
-            letter-spacing: 1px;
-        }
-        section {
-            padding: 2rem 3rem;
-            background: #ffffff;
-            border-radius: 10px;
-            max-width: 950px;
-            margin: 0 auto 2.5rem auto;
-            box-shadow: 0 4px 16px rgba(10, 30, 63, 0.09);
-            display: flex;
-            flex-direction: column;
-            gap: 1.4rem;
-        }
-        section h2 {
-            font-family: 'Doto', 'Inter', sans-serif;
-            font-weight: 600;
-            color: #854cc7;
-            border-bottom: 2px solid #854cc7;
-            padding-bottom: 0.5rem;
-            margin-bottom: 1rem;
-        }
-        .project {
-            background: #f8f9fc;
-            border: 1px solid #d9e2ec;
-            border-radius: 8px;
-            padding: 1rem 1.4rem;
-            box-shadow: 0 1px 4px rgba(10, 30, 63, 0.04);
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 1.1rem;
-        }
-        .project h3 {
-            color: #0a1e3f;
-            margin-bottom: 0.17rem;
-            font-size: 1.08rem;
-            font-weight: 600;
-        }
-        .project .badge {
-            background-color: #854cc7;
-            color: #fff;
-            padding: 2px 12px;
-            border-radius: 11px;
-            font-size: 0.81em;
-            font-weight: 600;
-            margin-left: 8px;
-            vertical-align: middle;
-            display: inline-block;
-        }
-        .project .badge.in-progress {
-            background-color: #ffe066;
-            color: #7d6b00;
-        }
-        .project p {
-            color: #33475b;
-            font-size: 1em;
-            margin: 0.3rem 0 0.8em 0;
-        }
-        .project a {
-            color: #854cc7;
-            font-weight: 600;
-            text-decoration: none;
-            border: 2px solid transparent;
-            padding: 6px 12px;
-            border-radius: 6px;
-            transition: background-color 0.22s, border-color 0.19s;
-            align-self: flex-start;
-        }
-        .project a:hover {
-            background-color: #854cc7;
-            color: #fff;
-            border-color: #854cc7;
-        }
-        .back-button {
-            background-color: #0a1e3f;
-            border: none;
-            color: white;
-            padding: 10px 22px;
-            text-align: center;
-            text-decoration: none;
-            display: inline-block;
-            font-size: 16px;
-            margin: 14px 2px 0 0;
-            cursor: pointer;
-            border-radius: 6px;
-        }
-        .back-button a {
-            color: #fefefe;
-            text-decoration: none;
-        }
-        footer {
-            background-color: #0a1e3f;
-            color: #fefefe;
-            text-align: center;
-            padding: 1rem 0;
-        }
-        @media (max-width: 768px) {
-            header h1 { font-size: 1.5rem; }
-            section { padding: 1.2rem 0.5rem; gap: 1rem; }
-            .project { padding: 8px 4px; }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="theme-nlp">
 
-    <header>
-        <h1>NLP Projects</h1>
+    <header class="subpage-header">
+        <h1>Natural Language Processing Projects</h1>
+        <div class="header-stripe"></div>
+        <p>Transformers, Text Classification, Evaluation Calibration & Document OCR</p>
     </header>
 
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="computer-vision.html" class="bottom-nav-link">
+            <i class="fa-solid fa-eye"></i>
+            <span>CV</span>
+        </a>
+        <a href="nlp.html" class="bottom-nav-link active">
+            <i class="fa-solid fa-language"></i>
+            <span>NLP</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Top Navigation (Desktop) -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#projects">Featured</a></li>
+            <li><a href="computer-vision.html">Computer Vision</a></li>
+            <li><a href="nlp.html" class="active">NLP Projects</a></li>
+            <li><a href="other-ai.html">Other AI & ML</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
     <section id="projects">
-        <h2>Projects</h2>
+        <h2>Transformers, Text Intelligence & Document AI</h2>
 
         <div class="project">
             <h3>
-                coming-soon-01 <span class="badge in-progress">Working on it</span>
+                EduBERT: Intelligent Question Classification <span class="badge nlp">Kaggle Bronze</span>
             </h3>
             <p>
-                New NLP project is currently being developed. Project info and code will be released soon!
+                Fine-tuned a BERT-based transformer classifier in PyTorch to automatically categorize educational questions by topic and cognitive difficulty level.
             </p>
-            <a href="#">View Project</a>
+            <ul>
+                <li>Transformer tokenization, attention mask handling, and AdamW linear warmup scheduling</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal for clean architecture and reproducible evaluation</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                coming-soon-02 <span class="badge in-progress">Working on it</span>
+                EscalGuard: Neural Text-Based Escalation Predictor <span class="badge nlp">Kaggle Bronze</span>
             </h3>
             <p>
-                Stay tuned for updates on an innovative NLP project using deep neural networks.
+                Engineered a neural NLP pipeline to flag high-risk customer support tickets before escalation, helping support teams prioritize urgent issues early.
             </p>
-            <a href="#">View Project</a>
+            <ul>
+                <li>Handled severe class imbalance using weighted loss functions and threshold tuning</li>
+                <li>Awarded a Kaggle Notebook Bronze Medal with 10+ community upvotes</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                coming-soon-03 <span class="badge in-progress">Working on it</span>
+                Why Accuracy Fails: AI Text Detection with PyTorch <span class="badge pytorch">PyTorch</span>
             </h3>
             <p>
-                More details on this natural language processing tool will be shared soon.
+                Built a deep learning classifier to detect LLM-generated vs. human-written text while demonstrating why raw accuracy misleads on imbalanced text distributions.
             </p>
-            <a href="#">View Project</a>
+            <ul>
+                <li>Benchmarked Precision-Recall curves, F1-score, ROC-AUC, and probability calibration</li>
+                <li>Highlighted evaluation pitfalls critical for real-world NLP deployment</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
         <div class="project">
             <h3>
-                coming-soon-04 <span class="badge in-progress">Working on it</span>
+                SpanishInvoice OCR Information Extraction <span class="badge nlp">Document AI</span>
             </h3>
             <p>
-                A novel NLP utility is under construction. Documentation and code base will be published soon.
+                Developed an end-to-end PyTorch OCR and structured key-value extraction pipeline for parsing line items, tax fields, and totals from Spanish-language invoices.
             </p>
-            <a href="#">View Project</a>
+            <ul>
+                <li>Combined optical character recognition preprocessing with neural entity extraction</li>
+                <li>Structured noisy document layouts into clean JSON/tabular records</li>
+            </ul>
+            <a href="https://www.kaggle.com/yashpalthakor/code" target="_blank">View on Kaggle</a>
         </div>
 
-        <div class="back-button"><a href="index.html">Back to Portfolio</a></div>
+        <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
     </section>
 
     <footer>
-        <p>© 2025 Yashpalsinh Thakor. All rights reserved.</p>
+        <p>© 2026 Yashpalsinh Thakor. All rights reserved.</p>
     </footer>
+
 </body>
 </html>
