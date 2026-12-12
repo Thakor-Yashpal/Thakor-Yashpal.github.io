@@ -10,16 +10,63 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1e3f'/><text x='50' y='67' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'>YT</text></svg>">
+    <style>
+        .resume-actions {
+            margin-top: 1.15rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+        }
+        .resume-meta {
+            margin-top: 0.85rem;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--border);
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.15rem;
+        }
+        .pdf-viewer-frame {
+            width: 100%;
+            height: 780px;
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-md);
+            background: var(--surface-subtle);
+            display: block;
+        }
+        .project-stack {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.78rem;
+            color: var(--link-color);
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .pdf-viewer-frame {
+                height: 480px;
+            }
+        }
+    </style>
 </head>
 <body>
 
     <header class="subpage-header">
         <h1>Curriculum Vitae</h1>
         <div class="header-stripe"></div>
-        <p>Yashpalsinh Thakor — AI/ML & Computer Vision Engineer</p>
-        <div style="margin-top: 1rem;">
-            <a href="Yashpalsinh_Thakor_Resume.pdf" download class="hub-btn"><i class="fa-solid fa-file-arrow-down"></i> Download PDF</a>
-            <a href="Yashpalsinh_Thakor_Resume.pdf" target="_blank" class="hub-btn" style="margin-left: 0.5rem;"><i class="fa-solid fa-up-right-from-square"></i> Open PDF</a>
+        <p>Yashpalsinh Thakor — Deep Learning & Computer Vision Engineer | PyTorch | Python</p>
+        <div class="resume-actions">
+            <a href="Yashpalsinh_Thakor_Resume.pdf" download="Yashpalsinh_Thakor_Resume.pdf" class="hub-btn">
+                <i class="fa-solid fa-file-arrow-down"></i> Download PDF
+            </a>
+            <a href="Yashpalsinh_Thakor_Resume.pdf" target="_blank" rel="noopener" class="hub-btn">
+                <i class="fa-solid fa-up-right-from-square"></i> Open PDF in New Tab
+            </a>
+            <a href="#pdf-preview" class="hub-btn">
+                <i class="fa-solid fa-eye"></i> Preview PDF Document
+            </a>
         </div>
     </header>
 
@@ -60,47 +107,52 @@
         </ul>
     </nav>
 
+    <!-- PROFESSIONAL SUMMARY -->
     <section id="summary">
-        <h2>Summary</h2>
+        <h2>Professional Summary</h2>
         <p>
-            AI/ML & Computer Vision Engineer building end-to-end PyTorch systems across computer vision, reinforcement learning, and tabular modeling—from leak-free Stratified K-Fold cross-validation to ONNX Runtime and FastAPI deployment. Achieved 0.9532 ROC-AUC with a custom PyTorch Tabular Transformer and 0.96111 evaluation score with a LightGBM/XGBoost/CatBoost ensemble. Open-source ML/DL contributor and Microsoft Learn Student Ambassador who has trained 230+ learners.
+            Deep Learning and Computer Vision Engineer with 2+ years of hands-on experience building end-to-end machine learning systems in PyTorch across computer vision, reinforcement learning, and tabular modeling. Experienced in model training, leak-free Stratified K-Fold cross-validation, and deployment with ONNX Runtime and FastAPI. Achieved 0.9532 ROC-AUC with a custom Tabular Transformer and a 0.96111 Kaggle evaluation score with a LightGBM/XGBoost/CatBoost ensemble. Open-source contributor and Microsoft Learn Student Ambassador who trained 230+ learners.
         </p>
-        <p style="margin-top: 0.6rem; font-size: 0.9rem;">
-            <strong>Location:</strong> Vadodara, Gujarat, India  | 
-            <strong>Phone:</strong> +91 7573914578  | 
-            <strong>Email:</strong> <a href="mailto:thakoryashpal755@gmail.com">thakoryashpal755@gmail.com</a>
-        </p>
+        <div class="resume-meta">
+            <span><strong>Location:</strong> Vadodara, Gujarat, India</span>
+            <span><strong>Phone:</strong> +91 7573914578</span>
+            <span><strong>Email:</strong> <a href="mailto:thakoryashpal755@gmail.com">thakoryashpal755@gmail.com</a></span>
+            <span><strong>Portfolio:</strong> <a href="https://thakor-yashpal.github.io" target="_blank" rel="noopener">thakor-yashpal.github.io</a></span>
+        </div>
     </section>
 
+    <!-- TECHNICAL SKILLS -->
     <section id="skills">
         <h2>Technical Skills</h2>
         <ul class="clean-list">
-            <li><strong>Languages:</strong> Python (OOP, modular pipelines), Rust, R, SQL, HTML, CSS, JavaScript</li>
-            <li><strong>Deep Learning & Vision:</strong> PyTorch, TensorFlow, JAX, Ultralytics YOLOv8, OpenCV, U-Net, ResNet, Transformers (Multi-Head Attention), CNNs, RNNs, Deep Q-Networks (DQN), Grad-CAM</li>
-            <li><strong>Tabular ML & Evaluation:</strong> Scikit-learn, LightGBM, XGBoost, CatBoost, NumPy, Pandas, Feature Engineering, Stratified K-Fold Cross-Validation, Ensembling, ROC-AUC, mAP@50, F1-score, Dice/IoU</li>
-            <li><strong>NLP & GenAI:</strong> Hugging Face Transformers, BERT, RoBERTa, LangChain, Gemini API, OCR</li>
-            <li><strong>Deployment & Tooling:</strong> FastAPI, ONNX Runtime, Streamlit, CUDA, Flask, REST APIs, Git, GitHub, Linux, Kaggle, Jupyter, Roboflow</li>
+            <li><strong>Languages:</strong> Python, SQL, R, Rust, JavaScript, HTML, CSS</li>
+            <li><strong>Deep Learning & Computer Vision:</strong> PyTorch, TensorFlow, JAX, YOLOv8 (Ultralytics), OpenCV, Object Detection, Image Segmentation, U-Net, ResNet, CNN, RNN, Transformers, Multi-Head Attention, Deep Q-Networks (DQN), Reinforcement Learning, Grad-CAM</li>
+            <li><strong>Machine Learning:</strong> Scikit-learn, LightGBM, XGBoost, CatBoost, NumPy, Pandas, Feature Engineering, Ensemble Learning, Hyperparameter Tuning, Data Augmentation, Stratified K-Fold Cross-Validation</li>
+            <li><strong>Model Evaluation:</strong> ROC-AUC, mAP@50, F1-score, Dice Coefficient, IoU, Permutation Feature Importance</li>
+            <li><strong>NLP & Generative AI:</strong> Hugging Face Transformers, BERT, RoBERTa, LangChain, Gemini API, OCR</li>
+            <li><strong>Deployment & Tools:</strong> FastAPI, Flask, REST APIs, ONNX Runtime, Streamlit, CUDA, Git, GitHub, Linux, Jupyter, Kaggle, Roboflow</li>
         </ul>
     </section>
 
+    <!-- PROFESSIONAL EXPERIENCE -->
     <section id="experience">
-        <h2>Experience</h2>
+        <h2>Professional Experience</h2>
 
         <div class="experience">
             <h3>ML/DL Developer — Quantumvest</h3>
-            <p class="date">Oct 2025 – May 2026 | India (Remote)</p>
+            <p class="date">Oct 2025 – May 2026 | Remote, India</p>
             <ul class="clean-list">
-                <li>Built and fine-tuned scalable PyTorch models (with TensorFlow and JAX experimentation) using custom loss functions and training loops to improve classification F1-score and generalization.</li>
-                <li>Engineered reproducible cross-validation and feature workflows, accelerating experiment iteration and optimizing inference latency via ONNX Runtime export.</li>
-                <li>Packaged trained models into modular Python inference scripts and FastAPI REST endpoints in collaboration with teammates through Git and GitHub.</li>
+                <li>Built and fine-tuned PyTorch deep learning models (with TensorFlow and JAX experimentation) using custom loss functions and training loops to improve classification F1-score and generalization.</li>
+                <li>Developed reproducible cross-validation and feature engineering workflows that sped up experiment iteration; reduced inference latency by exporting models to ONNX Runtime.</li>
+                <li>Deployed trained models as modular Python inference scripts and FastAPI REST endpoints, collaborating with teammates through Git and GitHub.</li>
             </ul>
         </div>
 
         <div class="experience">
-            <h3>Open Source ML/DL Developer — OSCG VIT</h3>
+            <h3>Open Source ML/DL Developer — OSCG, VIT</h3>
             <p class="date">Feb 2025 – Oct 2025</p>
             <ul class="clean-list">
-                <li>Contributed code improvements, bug fixes, and pull requests across PyTorch-based open-source repositories while incorporating maintainer code-review feedback.</li>
+                <li>Contributed code improvements, bug fixes, and pull requests to PyTorch-based open-source repositories, incorporating maintainer code-review feedback.</li>
                 <li>Improved model generalization and training throughput through hyperparameter tuning, data augmentation pipelines, and GPU data-loading profiling.</li>
             </ul>
         </div>
@@ -109,83 +161,106 @@
             <h3>Python Developer Intern (AI/ML) — lablab.ai</h3>
             <p class="date">Feb 2024 – May 2024 | Remote</p>
             <ul class="clean-list">
-                <li>Automated data preprocessing workflows using Python, Pandas, and NumPy, accelerating dataset preparation and delivering working AI/ML prototypes.</li>
+                <li>Automated data preprocessing workflows with Python, Pandas, and NumPy, accelerating dataset preparation and delivering working AI/ML prototypes.</li>
             </ul>
         </div>
 
         <div class="experience">
-            <h3>Microsoft Learn Student Ambassador (Alpha & Beta)</h3>
+            <h3>Microsoft Learn Student Ambassador (Alpha & Beta) — Microsoft</h3>
             <p class="date">Sep 2023 – Oct 2025 | Vadodara, India</p>
             <ul class="clean-list">
-                <li>Organized and led hands-on coding and AI/ML workshops for 230+ participants, mentoring peers on Python programming, Git workflows, and practical machine learning evaluation.</li>
+                <li>Organized and led hands-on Python, Git, and machine learning workshops for 230+ participants, mentoring peers on model evaluation and best practices.</li>
             </ul>
         </div>
 
         <div class="experience">
-            <h3>Frontend Developer (Virtual Program) — Nike</h3>
+            <h3>Frontend Developer, Virtual Experience Program — Nike</h3>
             <p class="date">May 2023 – Oct 2023 | Remote</p>
             <ul class="clean-list">
-                <li>Developed a responsive daily activity tracker web application using HTML, CSS, and JavaScript while collaborating on structured front-end codebases.</li>
+                <li>Developed a responsive daily activity tracker web application using HTML, CSS, and JavaScript within a structured front-end codebase.</li>
             </ul>
         </div>
     </section>
 
+    <!-- PROJECTS -->
     <section id="projects">
-        <h2>Featured Projects</h2>
-
-        <div class="project">
-            <div>
-                <h3>Deep Reinforcement Learning Algorithms for Snake Game <span class="badge pytorch">PyTorch</span></h3>
-                <p>Implemented and benchmarked deep reinforcement learning agents (DQN, Double DQN, and Dueling DQN) from scratch in PyTorch with experience replay buffers, target network stabilization, and comparative reward-shaping analysis.</p>
-            </div>
-            <a href="https://github.com/Thakor-Yashpal/Deep-Reinforcement-Learning-Algorithms-for-Snake-Game" target="_blank">GitHub</a>
-        </div>
+        <h2>Projects</h2>
 
         <div class="project">
             <div>
                 <h3>Attention Is All Your Heart Needs — PyTorch Tabular Transformer <span class="badge pytorch">PyTorch</span></h3>
+                <p class="project-stack">PyTorch, Multi-Head Self-Attention, Scikit-learn, Kaggle</p>
                 <p>Achieved 0.9532 ROC-AUC on Kaggle Playground S6E2 by designing a feature-tokenized Transformer with multi-head self-attention and custom training loops under leak-free Stratified K-Fold cross-validation.</p>
             </div>
-            <a href="https://www.kaggle.com/code/yashpalthakor/attention-is-all-your-heart-needs-a-pytorch-95156" target="_blank">Kaggle</a>
+            <a href="https://www.kaggle.com/code/yashpalthakor/attention-is-all-your-heart-needs-a-pytorch-95156" target="_blank" rel="noopener">View on Kaggle</a>
         </div>
 
         <div class="project">
             <div>
                 <h3>Brain Tumor Detection & Segmentation <span class="badge cv">Computer Vision</span></h3>
-                <p>Trained a hybrid ResNet18 and U-Net pipeline in PyTorch on brain MRI scans with combined Dice/BCE loss, strict patient-level splits, and Grad-CAM visual explanations evaluated via Dice and IoU.</p>
+                <p class="project-stack">PyTorch, ResNet18, U-Net, Grad-CAM</p>
+                <p>Trained a hybrid ResNet18 and U-Net pipeline on brain MRI scans using combined Dice/BCE loss and strict patient-level splits; evaluated with Dice and IoU and added Grad-CAM visual explanations.</p>
             </div>
-            <a href="https://www.kaggle.com/code/yashpalthakor/brain-tumor-detection-pytorch-resnet18-grad-cam" target="_blank">Kaggle</a>
+            <a href="https://www.kaggle.com/code/yashpalthakor/brain-tumor-detection-pytorch-resnet18-grad-cam" target="_blank" rel="noopener">View on Kaggle</a>
         </div>
 
         <div class="project">
             <div>
                 <h3>Solar Magnetic Tornado & Solar Panel Detection Pipelines <span class="badge cv">YOLOv8</span></h3>
-                <p>Built end-to-end object detection pipelines in PyTorch and YOLOv8 (including Russian Olympiad in AI 2026 Task C) featuring custom bounding-box augmentation, mAP@50 evaluation, and inference latency optimization.</p>
+                <p class="project-stack">PyTorch, Ultralytics YOLOv8, OpenCV, Roboflow</p>
+                <p>Built end-to-end object detection pipelines (including Russian Olympiad in AI 2026, Task C) with custom bounding-box augmentation, mAP@50 evaluation, and inference latency optimization.</p>
             </div>
-            <a href="https://www.kaggle.com/code/yashpalthakor/yolov8-solar-magnetic-tornado-detection" target="_blank">Kaggle</a>
+            <a href="https://www.kaggle.com/code/yashpalthakor/yolov8-solar-magnetic-tornado-detection" target="_blank" rel="noopener">View on Kaggle</a>
         </div>
 
         <div class="project">
             <div>
                 <h3>GBDT Ensemble Pipeline & Personality Pulse <span class="badge">Tabular & Deployment</span></h3>
-                <p>Reached 0.96111 Kaggle evaluation score with a leak-free Stratified K-Fold GBDT ensemble (LightGBM, XGBoost, CatBoost); built PersonalityPulse in PyTorch (~99% validation accuracy) with permutation feature importance and a live Streamlit interface.</p>
+                <p class="project-stack">LightGBM, XGBoost, CatBoost, PyTorch, Streamlit</p>
+                <p>Reached a 0.96111 Kaggle evaluation score with a leak-free Stratified K-Fold GBDT ensemble; built PersonalityPulse in PyTorch (~99% validation accuracy) with permutation feature importance and a live Streamlit app.</p>
             </div>
-            <a href="https://github.com/Thakor-Yashpal/PersonalityPulse" target="_blank">GitHub</a>
+            <a href="https://github.com/Thakor-Yashpal/PersonalityPulse" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>Deep Reinforcement Learning for Snake Game <span class="badge pytorch">PyTorch</span></h3>
+                <p class="project-stack">PyTorch, DQN, Double DQN, Dueling DQN</p>
+                <p>Implemented and benchmarked DQN, Double DQN, and Dueling DQN agents from scratch with experience replay, target networks, and comparative reward-shaping analysis.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal/Deep-Reinforcement-Learning-Algorithms-for-Snake-Game" target="_blank" rel="noopener">View on GitHub</a>
         </div>
     </section>
 
+    <!-- EDUCATION, CERTIFICATIONS, HONORS & LANGUAGES -->
     <section id="education-certifications">
         <h2>Education, Certifications & Honors</h2>
         <ul class="cert-list">
-            <li><strong>Education & Training:</strong> Self-Taught AI/ML & Deep Learning Engineer (2021 – Present) — Intensive specialization in PyTorch, computer vision, reinforcement learning, Kaggle competitions, and open-source engineering.</li>
-            <li><strong>Professional Certificates & Specializations:</strong> PyTorch for Deep Learning Professional Certificate (DeepLearning.AI); IBM AI Engineering Professional Certificate (IBM); MathWorks Computer Vision Engineer Professional Certificate; Reinforcement Learning Specialization (University of Alberta); Deep Learning Specialization (DeepLearning.AI); Deep Learning for Computer Vision Specialization (MathWorks); Machine Learning Specialization (Stanford Online & DeepLearning.AI); Mastering PyTorch Specialization (Packt).</li>
-            <li><strong>Verified CS & AI Coursework:</strong> Algorithms, Part I & Part II (Princeton University); Foundations of Deep Reinforcement Learning with PyTorch (Packt); Deep Learning with PyTorch & Introduction to Computer Vision and Image Processing (IBM); NVIDIA: Fundamentals of Deep Learning (Whizlabs); Optimize Vision Datasets & Optimizing/Deploying Computer Vision Models (Coursera); Crash Course on Python (Google); Version Control (Meta).</li>
-            <li><strong>Honors & Languages:</strong> Devpost Hackathon Winner; Google Cloud Hackathon Participant; Kaggle Notebook Bronze Medalist | Languages: English, Hindi, Gujarati, Spanish (Beginner).</li>
+            <li><strong>Education & Training:</strong> Self-Taught AI/ML and Deep Learning Engineer (2021 – Present) — PyTorch, computer vision, reinforcement learning, Kaggle competitions, and open-source engineering.</li>
+            <li><strong>Professional Certificates & Specializations:</strong> PyTorch for Deep Learning Professional Certificate (DeepLearning.AI); IBM AI Engineering Professional Certificate (IBM); Computer Vision Engineer Professional Certificate (MathWorks); Deep Learning Specialization (DeepLearning.AI); Machine Learning Specialization (Stanford Online & DeepLearning.AI); Reinforcement Learning Specialization (University of Alberta); Deep Learning for Computer Vision Specialization (MathWorks); Mastering PyTorch Specialization (Packt).</li>
+            <li><strong>Verified CS & AI Coursework:</strong> Algorithms, Parts I & II (Princeton University); Foundations of Deep Reinforcement Learning with PyTorch (Packt); Deep Learning with PyTorch and Introduction to Computer Vision and Image Processing (IBM); Fundamentals of Deep Learning (NVIDIA / Whizlabs); Crash Course on Python (Google); Version Control (Meta).</li>
+            <li><strong>Honors:</strong> Devpost Hackathon Winner; Google Cloud Hackathon Participant; Kaggle Notebook Bronze Medalist.</li>
+            <li><strong>Languages:</strong> English, Hindi, Gujarati, Spanish (Beginner).</li>
         </ul>
+    </section>
 
-        <div style="margin-top: 1.75rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-            <a href="Yashpalsinh_Thakor_Resume.pdf" download class="hub-btn"><i class="fa-solid fa-file-arrow-down"></i> Download Resume PDF</a>
-            <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+    <!-- EMBEDDED PDF VIEWER & DOWNLOAD -->
+    <section id="pdf-preview">
+        <h2>Resume PDF Preview</h2>
+        <object data="Yashpalsinh_Thakor_Resume.pdf" type="application/pdf" class="pdf-viewer-frame">
+            <p style="padding: 1.5rem; text-align: center;">
+                Your browser cannot display embedded PDFs directly.
+                <a href="Yashpalsinh_Thakor_Resume.pdf" download="Yashpalsinh_Thakor_Resume.pdf">Click here to download Yashpalsinh_Thakor_Resume.pdf</a>.
+            </p>
+        </object>
+
+        <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="Yashpalsinh_Thakor_Resume.pdf" download="Yashpalsinh_Thakor_Resume.pdf" class="hub-btn">
+                <i class="fa-solid fa-file-arrow-down"></i> Download Resume PDF
+            </a>
+            <a href="index.html" class="back-button">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
         </div>
     </section>
 
@@ -195,3 +270,4 @@
 
 </body>
 </html>
+
