@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects - Yashpalsinh Thakor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1e3f'/><text x='50' y='67' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'>YT</text></svg>">
+</head>
+<body>
+
+    <header class="subpage-header">
+        <h1>Project Archive</h1>
+        <div class="header-stripe"></div>
+        <p>Computer Vision, Natural Language Processing, Reinforcement Learning & Tabular ML</p>
+        <div style="margin-top: 1rem; display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;">
+            <a href="#cv-projects" class="hub-btn cv">Computer Vision</a>
+            <a href="#nlp-projects" class="hub-btn nlp">NLP & OCR</a>
+            <a href="#other-projects" class="hub-btn other">RL, Tabular & Quantum</a>
+        </div>
+    </header>
+
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="projects.html" class="bottom-nav-link active">
+            <i class="fa-solid fa-code"></i>
+            <span>Projects</span>
+        </a>
+        <a href="certifications.html" class="bottom-nav-link">
+            <i class="fa-solid fa-certificate"></i>
+            <span>Certs</span>
+        </a>
+        <a href="resume.html" class="bottom-nav-link">
+            <i class="fa-solid fa-file-lines"></i>
+            <span>Resume</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Top Navigation (Desktop) -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- COMPUTER VISION -->
+    <section id="cv-projects">
+        <h2>Computer Vision Projects</h2>
+
+        <div class="project">
+            <div>
+                <h3>Brain Tumor Detection & Segmentation <span class="badge cv">PyTorch · U-Net · Grad-CAM</span></h3>
+                <p>Hybrid ResNet18 and U-Net MRI classification and segmentation pipeline with strict patient-level splits and Grad-CAM visual explainability.</p>
+            </div>
+            <a href="https://www.kaggle.com/code/yashpalthakor/brain-tumor-detection-pytorch-resnet18-grad-cam" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>Solar Magnetic Tornado Detection <span class="badge cv">Ultralytics YOLOv8</span></h3>
+                <p>Astrophysical object detection pipeline built for the Russian Olympiad in AI 2026 (Task C) with custom bounding-box augmentations.</p>
+            </div>
+            <a href="https://www.kaggle.com/code/yashpalthakor/yolov8-solar-magnetic-tornado-detection" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>YOLOv8 Solar Panel Detection Pipeline <span class="badge cv">YOLOv8 · OpenCV · Roboflow</span></h3>
+                <p>End-to-end aerial solar panel detection workflow covering annotation, image preprocessing, augmentation, and mAP@50 latency benchmarking.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>CCTV Fall Detection System <span class="badge cv">YOLOv8-Pose</span></h3>
+                <p>Real-time human pose estimation and keypoint trajectory analysis pipeline for automated fall detection in surveillance video streams.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>Attention U-Net Pancreatic CT Segmentation <span class="badge cv">PyTorch · Medical Imaging</span></h3>
+                <p>3D/2D abdominal CT segmentation model utilizing attention gates to isolate low-contrast pancreatic structures with Dice/BCE loss.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>AI vs. Real Image Forensics (Two-Stream ViT) <span class="badge cv">Vision Transformer · Kaggle Bronze</span></h3>
+                <p>Dual-stream Vision Transformer analyzing spatial and frequency-domain artifacts to detect synthetic AI-generated imagery.</p>
+            </div>
+            <a href="https://www.kaggle.com/yashpalthakor" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>Rice Type Classification & Real-Time Emotion Recognition <span class="badge cv">PyTorch · Custom CNN</span></h3>
+                <p>GPU-accelerated custom CNNs for multi-class grain classification and low-latency OpenCV webcam facial emotion recognition.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal/Small-projrcts-for-DL/tree/main/Type%20Classification" target="_blank">View on GitHub</a>
+        </div>
+    </section>
+
+    <!-- NLP & OCR -->
+    <section id="nlp-projects">
+        <h2>Natural Language Processing & OCR</h2>
+
+        <div class="project">
+            <div>
+                <h3>EduBERT Question Classification <span class="badge nlp">BERT · Kaggle Bronze</span></h3>
+                <p>Fine-tuned transformer classifier categorizing educational STEM questions with stratified cross-validation and focal loss handling.</p>
+            </div>
+            <a href="https://www.kaggle.com/yashpalthakor" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>Financial Sentiment Analysis with RoBERTa <span class="badge nlp">Hugging Face · RoBERTa</span></h3>
+                <p>Domain-adapted RoBERTa sequence classification pipeline extracting bullish, bearish, and neutral sentiment signals from financial news.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>SpanishInvoice OCR & Structured Extraction <span class="badge nlp">OCR · Layout Parsing</span></h3>
+                <p>Automated optical character recognition and entity extraction pipeline parsing tax IDs, line items, and totals from Spanish commercial invoices.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank">View on GitHub</a>
+        </div>
+    </section>
+
+    <!-- OTHER AI & ML -->
+    <section id="other-projects">
+        <h2>Reinforcement Learning, Tabular ML & Quantum</h2>
+
+        <div class="project">
+            <div>
+                <h3>Deep Reinforcement Learning for Snake Game <span class="badge pytorch">PyTorch · DQN / Dueling DQN</span></h3>
+                <p>From-scratch PyTorch implementations of DQN, Double DQN, and Dueling DQN with experience replay and reward-shaping benchmarks.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal/Deep-Reinforcement-Learning-Algorithms-for-Snake-Game" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>Attention Is All Your Heart Needs <span class="badge pytorch">PyTorch Tabular Transformer</span></h3>
+                <p>Custom feature-tokenized multi-head self-attention network achieving 0.9532 ROC-AUC on Kaggle Playground S6E2.</p>
+            </div>
+            <a href="https://www.kaggle.com/code/yashpalthakor/attention-is-all-your-heart-needs-a-pytorch-95156" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>GBDT & Neural Tabular Ensembles (Kaggle Playground) <span class="badge">LightGBM · XGBoost · CatBoost</span></h3>
+                <p>10-fold Stratified ensembles and digit-level feature engineering pipelines across Employee Attrition (S6E12), Credit Card Fraud (S6E11), and Loan Payback (S5E11).</p>
+            </div>
+            <a href="https://www.kaggle.com/yashpalthakor" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>EscalGuard & Stress/Productivity Transformer <span class="badge">Tabular DL · Kaggle Bronze</span></h3>
+                <p>Awarded Kaggle Notebook Bronze Medals for customer support escalation prediction and behavioral stress/productivity transformer modeling.</p>
+            </div>
+            <a href="https://www.kaggle.com/yashpalthakor" target="_blank">View on Kaggle</a>
+        </div>
+
+        <div class="project">
+            <div>
+                <h3>QubitOpt Quantum Circuit Optimization & TMDB Hybrid Recommender <span class="badge">Quantum · RecSys</span></h3>
+                <p>Variational quantum circuit optimization experiments alongside a hybrid collaborative + content-based movie recommendation engine.</p>
+            </div>
+            <a href="https://github.com/Thakor-Yashpal" target="_blank">View on GitHub</a>
+        </div>
+
+        <div style="margin-top: 1.75rem;">
+            <a href="index.html" class="back-button"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Yashpalsinh Thakor. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
